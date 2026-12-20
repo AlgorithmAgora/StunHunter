@@ -13,7 +13,3 @@ No CLI flags or configuration files needed.
 ## Disclaimer
 
 Intended for network diagnostics and authorized testing only. Do not capture traffic on networks you do not own or have explicit permission to monitor.
-
-## License
-
-MIT
