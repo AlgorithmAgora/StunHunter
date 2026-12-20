@@ -1,15 +1,19 @@
 # StunHunter
 
-STUN protocol traffic scanner for Windows 10 and Windows 11. Captures STUN packets on the fly, extracts public IPs, identifies the IP type (residential ISP, hosting/datacenter, mobile, VPN), and resolves approximate geolocation.
+Lightweight C utility for capturing and analyzing STUN packets in real time on Windows 10 and Windows 11. It inspects network frames on the fly, extracts public IP addresses, classifies the connection type (residential ISP, datacenter/hosting, mobile, VPN), and checks approximate geolocation.
 
-No CLI flags or configuration files needed.
+## Technical Overview
+* **Language:** C (Win32 API / Winsock2)
+* **Packet Capture:** Npcap / WinPcap (`wpcap`, `Packet.lib`)
+* **Protocol Parsing:** Raw Ethernet/IPv4/UDP header dissection and RFC 5389 STUN message parsing
 
-## Setup and Usage
+## Quick Start (Prebuilt Binary)
+1. Install [Npcap](https://npcap.com) (enable **WinPcap API-compatible Mode** during setup).
+2. Download `stun_logger.exe` from the **[Releases](../../releases)** page (or use the binary in the repository).
+3. Run `stun_logger.exe` as **Administrator** to allow raw packet capture.
 
-1. Download and install Npcap from https://npcap.com (WinPcap API-compatible mode is recommended if your build relies on legacy APIs).
-2. Download `StunHunter.exe` from the Releases section.
-3. Run `StunHunter.exe` as Administrator.
+## Building from Source
+Ensure you have a C compiler (MinGW-w64 / GCC or MSVC) and the Npcap SDK headers/libraries available in your project directory:
 
-## Disclaimer
-
-Intended for network diagnostics and authorized testing only. Do not capture traffic on networks you do not own or have explicit permission to monitor.
+```bash
+gcc global-stunner.c -o stun_logger.exe -I. -L. -lwpcap -lPacket -lws2_32
