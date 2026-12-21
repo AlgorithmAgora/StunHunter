@@ -17,8 +17,9 @@ Lightweight C utility for capturing and analyzing STUN packets in real time on W
 
 ## Quick Start (Prebuilt Binary)
 1. Install [Npcap](https://npcap.com) (enable **WinPcap API-compatible Mode** during setup).
-2. Download `stun_logger.exe` from the **[Releases](../../releases)** page (or use the binary in the repository).
-3. Run `stun_logger.exe` as **Administrator** to allow raw packet capture.
+2. Download `Stun_Hunter.exe` from the **[Releases](../../releases)** page (or use the binary in the repository).
+3. Run `Stun_Hunter.exe` to extract the self-extracting archive.
+4. Run `stun_logger.exe` as **Administrator** to allow raw packet capture.
 
 ## Building from Source
 Ensure you have a C compiler (MinGW-w64 / GCC or MSVC) and the Npcap SDK headers/libraries available in your project directory:
