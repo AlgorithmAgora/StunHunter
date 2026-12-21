@@ -1,4 +1,12 @@
-# StunHunter
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="assets/logo-dark.png">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/logo-light.png">
+    <img alt="StunHunter Logo" src="assets/logo-light.png" width="120">
+  </picture>
+
+  <h1>StunHunter</h1>
+</div>
 
 Lightweight C utility for capturing and analyzing STUN packets in real time on Windows 10 and Windows 11. It inspects network frames on the fly, extracts public IP addresses, classifies the connection type (residential ISP, datacenter/hosting, mobile, VPN), and checks approximate geolocation.
 
